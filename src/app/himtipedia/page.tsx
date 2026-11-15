@@ -13,7 +13,7 @@ const entries = [
   {
     title: "Kepengurusan",
     description:
-      "Daftar pengurus dan susunan departemen Kabinet Innovara 2024/2025.",
+      "Daftar pengurus dan susunan departemen Kabinet Nexa 2026/2027.",
     link: "/himtipedia/kepengurusan",
   },
   {

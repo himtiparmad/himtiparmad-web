@@ -59,35 +59,33 @@ export default function NavigationBar() {
             <Link
               href="/"
               className={`flex h-full shrink-0 items-center transition-all duration-300 ease-apple ${
-                scrolled ? "pl-1.5 sm:pl-2" : "gap-2.5"
+                scrolled ? "gap-0 pl-1.5 sm:pl-2" : "gap-2.5"
               }`}
             >
               <span
-                className={`flex items-center justify-center transition-all duration-300 ease-apple ${
+                className={`flex shrink-0 items-center justify-center rounded-full bg-surface-canvas shadow-sm transition-all duration-300 ease-apple ${
                   scrolled
-                    ? "h-11 w-11 rounded-full bg-surface-canvas sm:h-12 sm:w-12"
-                    : "h-auto w-auto rounded-none bg-transparent"
+                    ? "h-10 px-3 sm:h-11 sm:px-3.5"
+                    : "h-9 px-3 sm:h-10 sm:px-3.5"
                 }`}
               >
                 <Image
                   src="/images/logo.svg"
-                  alt=""
+                  alt="HIMTI"
                   width={80}
                   height={36}
                   priority
-                  className={`w-auto transition-all duration-300 ease-apple ${
-                    scrolled ? "h-6" : "h-8"
-                  }`}
+                  className="h-5 w-auto transition-all duration-300 ease-apple sm:h-6"
                 />
               </span>
-              <span className="sr-only">HIMTI Innovara — Home</span>
+              <span className="sr-only">HIMTI Nexa — Home</span>
               <span
                 aria-hidden
                 className={`hidden text-caption-strong tracking-[0.06em] text-ink-on-dark transition-all duration-300 desktop:inline ${
                   scrolled ? "pointer-events-none w-0 overflow-hidden opacity-0" : "opacity-100"
                 }`}
               >
-                INNOVARA
+                NEXA
               </span>
             </Link>
 

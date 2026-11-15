@@ -5,10 +5,16 @@ import { cn } from "@/lib/utils";
 interface ProgramsProps {
   title: string;
   href: string;
+  status?: "Direncanakan" | "Terlaksana" | string;
   backgroundColor?: "white" | "green";
 }
 
-const Programs: React.FC<ProgramsProps> = ({ title, href, backgroundColor }) => {
+const Programs: React.FC<ProgramsProps> = ({
+  title,
+  href,
+  status,
+  backgroundColor,
+}) => {
   const isHighlight = backgroundColor === "green";
 
   return (
@@ -21,7 +27,21 @@ const Programs: React.FC<ProgramsProps> = ({ title, href, backgroundColor }) => 
           : "border-hairline bg-surface-canvas text-ink hover:border-ink/25"
       )}
     >
-      <p className="text-tagline">{title}</p>
+      <div className="flex flex-wrap items-center gap-2 sm:gap-3">
+        <p className="text-tagline">{title}</p>
+        {status && (
+          <span
+            className={cn(
+              "inline-flex items-center rounded-full px-2.5 py-0.5 text-caption font-medium",
+              status === "Direncanakan"
+                ? "bg-brand-subtle text-brand-dark border border-brand-primary/40"
+                : "bg-surface-parchment text-ink-muted border border-hairline"
+            )}
+          >
+            {status}
+          </span>
+        )}
+      </div>
       <span
         className={cn(
           "flex h-11 w-11 shrink-0 items-center justify-center rounded-full border transition-colors",

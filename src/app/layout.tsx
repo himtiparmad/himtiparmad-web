@@ -18,18 +18,18 @@ export const metadata: Metadata = {
     template: "%s | HIMTI Paramadina",
   },
   description:
-    "Website resmi Himpunan Mahasiswa Teknik Informatika (HIMTI) Universitas Paramadina Kabinet Innovara. Wadah inovasi, riset, dan kolaborasi mahasiswa Teknik Informatika.",
+    "Website resmi Himpunan Mahasiswa Teknik Informatika (HIMTI) Universitas Paramadina Kabinet Nexa. Wadah inovasi, riset, dan kolaborasi mahasiswa Teknik Informatika.",
   keywords: [
     "HIMTI",
     "HIMTI Paramadina",
     "Teknik Informatika",
     "Universitas Paramadina",
-    "Innovara",
-    "Himti Innovara",
+    "Nexa",
+    "Himti Nexa",
   ],
   authors: [{ name: "HIMTI Paramadina" }],
   openGraph: {
-    title: "HIMTI Paramadina | Kabinet Innovara",
+    title: "HIMTI Paramadina | Kabinet Nexa",
     description:
       "Website resmi Himpunan Mahasiswa Teknik Informatika Universitas Paramadina. Kolaborasi, inovasi, dan teknologi masa depan.",
     url: "https://himti.paramadina.ac.id",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "HIMTI Paramadina | Kabinet Innovara",
+    title: "HIMTI Paramadina | Kabinet Nexa",
     description:
       "Website resmi Himpunan Mahasiswa Teknik Informatika Universitas Paramadina.",
   },

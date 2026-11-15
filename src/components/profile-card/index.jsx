@@ -34,7 +34,7 @@ function getLayoutConfig(count) {
 
 export default function ProfileCard({ images, imagesTop = [], imagesBottom = [] }) {
   const rawImages = images && images.length > 0 ? images : [...imagesTop, ...imagesBottom];
-  const allImages = rawImages.map((src) => (src.includes("?") ? src : `${src}?v=4`));
+  const allImages = rawImages.map((src) => (src.includes("?") ? src : `${src}?v=8`));
   const config = getLayoutConfig(allImages.length);
 
   return (

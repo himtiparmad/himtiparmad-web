@@ -107,13 +107,13 @@ export default function Division() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           >
-            <p className="eyebrow">Struktur Kepengurusan 2024/2025</p>
+            <p className="eyebrow">Struktur Kepengurusan Kabinet Nexa</p>
             <h1 className="heading-hero mt-4">
               Departemen &amp; Divisi <br className="hidden sm:block" />
-              <span className="text-brand-link">Kabinet Innovara</span>
+              <span className="text-brand-link">Kabinet Nexa</span>
             </h1>
             <p className="lead-copy mt-5 max-w-2xl text-ink-muted">
-              Struktur HIMTI Innovara terbagi menjadi 6 departemen strategis yang
+              Struktur HIMTI Nexa terbagi menjadi 6 departemen strategis yang
               bekerja secara sinergis dan terintegrasi untuk mendukung
               pengembangan potensi seluruh mahasiswa Teknik Informatika
               Universitas Paramadina.

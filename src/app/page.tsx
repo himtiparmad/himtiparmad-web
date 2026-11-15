@@ -15,18 +15,18 @@ const faqs = [
   },
   {
     q: "Apa nama kabinet HIMTI Paramadina?",
-    a: "Setiap kepengurusan memiliki nama kabinet berbeda. Periode 24/25 bernama kabinet ‘Innovara’, bermakna alam baru dengan filosofi menciptakan dimensi baru yang berfokus pada riset dan pengembangan.",
+    a: "Setiap kepengurusan memiliki nama kabinet berbeda. Periode 2026/2027 bernama kabinet ‘Nexa’ (Next Era), hadir dengan generasi baru dan energi baru untuk berinovasi, berkolaborasi, dan membawa HIMTI melangkah lebih jauh.",
   },
   {
-    q: "Apakah HIMTI Innovara memiliki slogan/tagline?",
-    a: "HIMTI Innovara memiliki slogan “A Team Like No Other”, bermakna hadir sebagai tim baru berkarakter inovatif dan dinamis.",
+    q: "Apakah HIMTI Nexa memiliki slogan/tagline?",
+    a: "HIMTI Nexa hadir dengan semangat generasi baru dan energi baru yang siap membawa HIMTI melangkah lebih jauh sebagai wadah bagi generasi masa depan IT yang luar biasa.",
   },
   {
-    q: "Bagaimana struktur organisasi HIMTI Innovara?",
+    q: "Bagaimana struktur organisasi HIMTI Nexa?",
     a: "Struktur terdiri dari Ketua Umum, Wakil Ketua, serta 6 Departemen: Administrasi & Keuangan, Riset & Teknologi, Pendidikan & Pelatihan, Kreatif & Desain, Media & Publikasi, serta Humas & Diplomasi.",
   },
   {
-    q: "Siapa saja yang boleh menjadi pengurus HIMTI Innovara?",
+    q: "Siapa saja yang boleh menjadi pengurus HIMTI Nexa?",
     a: "Semua mahasiswa aktif Program Studi Teknik Informatika Universitas Paramadina berhak mendaftarkan diri saat open recruitment pengurus.",
   },
   {
@@ -43,7 +43,7 @@ export default function Home() {
         <div className="container-page text-center">
           <p className="eyebrow"># The Next Level Squad</p>
           <h1 className="heading-hero mx-auto mt-4 max-w-[980px]">
-            HIMTI <span className="text-brand-link">INNOVARA</span>
+            HIMTI <span className="text-brand-link">NEXA</span>
           </h1>
           <p className="lead-copy mx-auto mt-5 max-w-2xl text-ink-muted">
             Selamat datang di perjalanan inovasi, kolaborasi, dan keunggulan
@@ -102,11 +102,10 @@ export default function Home() {
         <div className="container-page">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div className="max-w-2xl">
-              <p className="eyebrow-dark">Agenda Mendatang</p>
-              <h2 className="heading-lg mt-3">Program yang Akan Datang</h2>
+              <p className="eyebrow-dark">Agenda Terdekat &amp; Terlaksana</p>
+              <h2 className="heading-lg mt-3">Program Kerja Unggulan</h2>
               <p className="body-copy-dark mt-4">
-                Beberapa program unggulan yang akan diselenggarakan oleh HIMTI
-                Paramadina dalam waktu dekat.
+                Program kerja unggulan HIMTI Paramadina Kabinet Nexa 2026/2027.
               </p>
             </div>
             <Link href="/proker" className="btn-link-dark shrink-0">
@@ -117,16 +116,16 @@ export default function Home() {
 
           <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-2">
             <EventImage
-              src="/images/itfest_4.jpg"
+              src="/images/ip_routing.jpg"
               href="/proker"
-              alt="HIMTI IT Fest Competition 5.0"
-              title="HIMTI IT Fest Competition 5.0"
+              alt="IP Routing (Malam Keakraban)"
+              title="IP Routing (Malam Keakraban)"
             />
             <EventImage
-              src="/images/reformatics_24.jpg"
+              src="/images/itfest_6.jpg"
               href="/proker"
-              alt="Reformatics 2025"
-              title="Reformatics 2025"
+              alt="IT FEST 6.0 (Terlaksana)"
+              title="IT FEST 6.0 (Terlaksana)"
             />
           </div>
         </div>
@@ -146,7 +145,12 @@ export default function Home() {
 
           <div className="mt-10 flex flex-col gap-3">
             {featuredData.map((item) => (
-              <Programs key={item.name} title={item.name} href={item.href} />
+              <Programs
+                key={item.name}
+                title={item.name}
+                href={item.href}
+                status={item.status}
+              />
             ))}
             <Programs
               title="Jelajahi Semua Program Kerja"

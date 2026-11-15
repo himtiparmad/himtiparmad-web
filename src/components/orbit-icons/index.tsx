@@ -77,7 +77,7 @@ export default function OrbitIcons() {
             src="/images/kabinet_innovara.svg"
             width={200}
             height={200}
-            alt="Kabinet Innovara"
+            alt="Kabinet Nexa"
             className="w-16 sm:w-20 md:w-24"
           />
         </div>

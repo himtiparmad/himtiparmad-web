@@ -12,6 +12,11 @@ import {
   MapPin,
   X,
   LucideIcon,
+  Megaphone,
+  HeartHandshake,
+  Building2,
+  Wrench,
+  Network,
 } from "lucide-react";
 
 interface ProgramItem {
@@ -30,54 +35,67 @@ const programs: ProgramItem[] = [
   {
     number: "01",
     title: "Bukber HIMTI 2026",
-    category: "Internal & Kebersamaan",
-    status: "Scheduled",
-    dateEstimate: "Maret 2026",
-    location: "Kampus Cipayung, Univ Paramadina",
+    category: "Internal & Kekeluargaan",
+    status: "Completed",
+    dateEstimate: "Selasa, 10 Maret 2026 (Terlaksana)",
+    location: "Universitas Paramadina",
     description:
-      "Ruang untuk mempererat silaturahmi, kekeluargaan, dan kebersamaan seluruh keluarga besar Teknik Informatika Paramadina.",
+      "Buka puasa bersama keluarga besar Teknik Informatika Universitas Paramadina untuk mempererat tali silaturahmi, kebersamaan, dan kekeluargaan mahasiswa, dosen, serta alumni.",
     detailedInfo:
-      "Kegiatan buka puasa bersama tahunan yang menghadirkan mahasiswa lintas angkatan, dosen, serta alumni HIMTI untuk bertukar pengalaman dan mempererat networking.",
+      "Kegiatan rutin tahunan Bukber HIMTI 2026 diselenggarakan pada Selasa, 10 Maret 2026, menjadi wadah bertukar cerita, sharing seputar perkuliahan dan dunia profesional, serta memperkokoh solidaritas antar angkatan Teknik Informatika.",
     icon: Users,
   },
   {
     number: "02",
     title: "IT FEST 6.0",
     category: "Kompetisi & Expo Nasional",
-    status: "Upcoming",
-    dateEstimate: "Mei 2026",
-    location: "Auditorium & Hybrid",
+    status: "Completed",
+    dateEstimate: "12, 13, 14 Oktober 2026 (Terlaksana)",
+    location: "Universitas Paramadina & Hybrid",
     description:
-      "Festival teknologi terbesar HIMTI yang berfokus pada kompetisi coding, UI/UX, webinar nasional, dan pameran inovasi.",
+      "Festival teknologi tahunan terbesar HIMTI Paramadina yang menyelenggarakan seminar nasional, kompetisi IT, dan pameran karya inovasi teknologi mahasiswa.",
     detailedInfo:
-      "IT FEST 6.0 membawa kompetisi tingkat perguruan tinggi se-Indonesia, didukung oleh keynote speaker praktisi industri tech ternama, serta showcase portofolio mahasiswa.",
+      "IT FEST 6.0 terselenggara secara sukses pada tanggal 12, 13, dan 14 Oktober 2026. Menghadirkan kompetisi, talkshow bersama praktisi industri, dan ekshibisi inovasi yang melibatkan partisipasi aktif mahasiswa dari berbagai perguruan tinggi.",
     icon: Sparkles,
   },
   {
     number: "03",
     title: "Kobit (Koding Bareng Informatika)",
     category: "Pendidikan & Pelatihan",
-    status: "Active",
-    dateEstimate: "Setiap Bulan",
-    location: "Lab Komputer / Google Meet",
+    status: "Completed",
+    dateEstimate: "Terlaksana / Rutin Berkala",
+    location: "Universitas Paramadina & Online",
     description:
-      "Sesi bimbingan belajar santai dan peer-learning untuk mata kuliah pemrograman inti serta eksplorasi framework modern.",
+      "Program bimbingan belajar koding dan asistensi praktis bagi mahasiswa Informatika untuk memperkuat pemahaman fundamental dan implementasi teknologi.",
     detailedInfo:
-      "Program mentoring coding mingguan yang dipandu oleh mahasiswa senior dan alumni untuk membantu mahasiswa memahami materi perkuliahan, algoritma, serta web development.",
+      "Kobit (Koding Bareng Informatika) diselenggarakan oleh Department Human Capital & Education untuk membantu mahasiswa menguasai logika pemrograman, web development, dan penyelesaian proyek perkuliahan secara kolaboratif.",
     icon: Code2,
   },
   {
     number: "04",
     title: "Reformatics 2026",
-    category: "Pengabdian & Riset",
-    status: "Upcoming",
-    dateEstimate: "November 2026",
-    location: "Universitas Paramadina",
+    category: "Orientasi & Seminar Inspiratif",
+    status: "Completed",
+    dateEstimate: "Sabtu, 3 Oktober 2026 (Terlaksana)",
+    location: "Aula Gedung C, Universitas Paramadina Cipayung",
     description:
-      "Konferensi dan sharing hasil riset teknologi terapan mahasiswa bersama dosen dan institusi mitra.",
+      "Momen orientasi dan seminar inspiratif mahasiswa Informatika Paramadina bersama alumni untuk memperluas perspektif dan koneksi di dunia teknologi.",
     detailedInfo:
-      "Pentas riset dan publikasi ilmiah mahasiswa Informatika untuk memperkenalkan riset artificial intelligence, cyber security, dan software engineering ke khalayak luas.",
+      "Reformatics 2026 sukses diselenggarakan pada 3 Oktober 2026 bertempat di Aula Gedung C Kampus Cipayung dengan narasumber alumni Kak Fauzal mengusung tema 'Connecting on the Dots', menginspirasi mahasiswa baru dan aktif dalam merancang perjalanan akademis dan karir di bidang IT.",
     icon: CalendarDays,
+  },
+  {
+    number: "05",
+    title: "IP Routing",
+    category: "Malam Keakraban & Kaderisasi",
+    status: "Scheduled",
+    dateEstimate: "Mendatang (Direncanakan)",
+    location: "Lokasi Outbound / Villa & Paramadina",
+    description:
+      "Malam keakraban (Makrab) dan kegiatan orientasi kebersamaan mahasiswa Teknik Informatika Paramadina untuk membangun solidaritas keluarga besar informatika.",
+    detailedInfo:
+      "IP Routing adalah program malam keakraban (Makrab) yang serupa dengan Reformatics dalam mempererat hubungan interpersonal. Fokus utamanya adalah kaderisasi, team-building, dan rekreasi bersama antar seluruh angkatan mahasiswa Informatika Paramadina.",
+    icon: Network,
   },
 ];
 
@@ -86,11 +104,28 @@ function statusClass(status: ProgramItem["status"]) {
     case "Active":
       return "bg-brand-subtle text-brand-link";
     case "Upcoming":
-      return "bg-surface-parchment text-brand-link";
+      return "bg-brand-subtle text-brand-link";
     case "Scheduled":
-      return "bg-surface-parchment text-ink-muted";
+      return "bg-brand-subtle text-brand-dark font-medium border border-brand-primary/40";
+    case "Completed":
+      return "bg-surface-parchment text-ink-muted border border-hairline";
     default:
       return "bg-surface-parchment text-ink-fine";
+  }
+}
+
+function statusLabel(status: ProgramItem["status"]) {
+  switch (status) {
+    case "Scheduled":
+      return "Direncanakan";
+    case "Completed":
+      return "Terlaksana";
+    case "Active":
+      return "Aktif";
+    case "Upcoming":
+      return "Mendatang";
+    default:
+      return status;
   }
 }
 
@@ -101,7 +136,7 @@ export default function ProgramKerjaPage() {
     <div className="w-full">
       <section className="tile-light section">
         <div className="container-narrow text-center">
-          <p className="eyebrow justify-center">Kabinet Innovara 2024/2025</p>
+          <p className="eyebrow justify-center">Kabinet Nexa 2026/2027</p>
           <h1 className="heading-hero mt-4">
             Program Kerja <span className="text-brand-link">HIMTI Paramadina</span>
           </h1>
@@ -147,7 +182,7 @@ export default function ProgramKerjaPage() {
                             program.status
                           )}`}
                         >
-                          {program.status}
+                          {statusLabel(program.status)}
                         </span>
                         <span className="text-caption text-ink-fine">
                           {program.number}
@@ -205,7 +240,7 @@ export default function ProgramKerjaPage() {
                       selectedProgram.status
                     )}`}
                   >
-                    {selectedProgram.status}
+                    {statusLabel(selectedProgram.status)}
                   </span>
                   <h3 className="mt-3 text-tagline text-ink">{selectedProgram.title}</h3>
                   <p className="mt-1 text-caption text-brand-link">{selectedProgram.category}</p>

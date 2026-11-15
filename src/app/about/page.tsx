@@ -51,20 +51,19 @@ export default function About() {
       {/* Intro */}
       <section className="tile-light section">
         <div className="container-narrow text-center">
-          <p className="eyebrow">Tentang Kabinet Innovara</p>
+          <p className="eyebrow">Tentang Kabinet Nexa</p>
           <h1 className="heading-hero mt-4">
             Mengenal Lebih Dekat <br className="hidden sm:block" />
             <span className="text-brand-link">HIMTI Universitas Paramadina</span>
           </h1>
 
           <p className="body-copy mx-auto mt-6 max-w-2xl">
-            Nama kabinet <strong className="text-ink">Innovara</strong> adalah
-            gabungan dari dua kata: <em>innovation</em> dan <em>vara</em>{" "}
-            (Sansekerta) yang berarti hadiah. Nama ini menyiratkan bahwa inovasi
-            adalah anugerah bernilai yang dapat dicapai melalui sinergi
-            kolaborasi, kerja keras, dan dedikasi bersama. Dengan filosofi ini,
-            HIMTI Paramadina mengedepankan semangat untuk terus bertransformasi
-            membentuk masa depan teknologi informasi yang inklusif dan solutif.
+            Nama kabinet <strong className="text-ink">Nexa</strong> (Next Era)
+            merepresentasikan generasi baru dan energi baru yang siap membawa
+            HIMTI Paramadina melangkah lebih jauh. Kami hadir untuk berinovasi,
+            berkolaborasi, dan menjadi wadah bagi generasi masa depan IT yang
+            luar biasa dalam membentuk ekosistem teknologi informasi yang inklusif
+            dan solutif.
           </p>
         </div>
       </section>
@@ -141,19 +140,19 @@ export default function About() {
           <div className="grid grid-cols-1 items-center gap-8 rounded-lg bg-surface-dark-2 p-8 md:grid-cols-12 md:p-12">
             <div className="relative aspect-square w-full overflow-hidden rounded-md bg-surface-dark-3 md:col-span-4">
               <Image
-                src="/images/ketum_himti.svg"
-                alt="Miftahul Fitriah — Ketua Umum HIMTI"
+                src="/images/ketum_himti.png"
+                alt="Raka Adrian Hartono — Ketua Umum HIMTI"
                 fill
                 sizes="(max-width: 768px) 100vw, 320px"
-                className="object-contain p-4"
+                className="object-cover"
                 priority
               />
             </div>
             <div className="md:col-span-8">
-              <p className="eyebrow-dark">Ketua Umum HIMTI Paramadina 2024/2025</p>
-              <h2 className="heading-md mt-3">Miftahul Fitriah</h2>
+              <p className="eyebrow-dark">Ketua Umum HIMTI Paramadina 2026/2027</p>
+              <h2 className="heading-md mt-3">Raka Adrian Hartono</h2>
               <p className="lead-copy mt-4 text-ink-on-dark-muted">
-                &quot;Kabinet Innovara berkomitmen menjadi jembatan bagi
+                &quot;Kabinet Nexa berkomitmen menjadi jembatan bagi
                 mahasiswa Informatika Paramadina untuk tidak hanya menguasai
                 teori, namun berani mengeksplorasi teknologi terapan, membangun
                 produk nyata, dan memberi dampak positif bagi masyarakat.&quot;
@@ -164,17 +163,17 @@ export default function About() {
           <div className="grid grid-cols-1 items-center gap-8 rounded-lg bg-surface-dark-2 p-8 md:grid-cols-12 md:p-12">
             <div className="relative aspect-square w-full overflow-hidden rounded-md bg-surface-dark-3 md:order-2 md:col-span-4">
               <Image
-                src="/images/waketum_himti.svg"
-                alt="Raka Adrian Hartono — Wakil Ketua Umum HIMTI"
+                src="/images/waketum_himti.png"
+                alt="Salsabila Adelia Putrie — Wakil Ketua Umum HIMTI"
                 fill
                 sizes="(max-width: 768px) 100vw, 320px"
-                className="object-contain p-4"
+                className="object-cover"
                 priority
               />
             </div>
             <div className="md:order-1 md:col-span-8">
-              <p className="eyebrow-dark">Wakil Ketua Umum HIMTI Paramadina 2024/2025</p>
-              <h2 className="heading-md mt-3">Raka Adrian Hartono</h2>
+              <p className="eyebrow-dark">Wakil Ketua Umum HIMTI Paramadina 2026/2027</p>
+              <h2 className="heading-md mt-3">Salsabila Adelia Putrie</h2>
               <p className="lead-copy mt-4 text-ink-on-dark-muted">
                 &quot;Organisasi yang hebat dibangun dari rasa saling percaya dan
                 kolaborasi yang solid. Kami hadir untuk memastikan setiap

@@ -16,24 +16,24 @@ import {
   MessageCircle,
 } from "lucide-react";
 
-import ketum from "@/assets/images/mita.png";
-import waketum from "@/assets/images/raka.png";
-import sekre from "@/assets/images/qilla.png";
-import bandar from "@/assets/images/rofiqo.png";
-import creative from "@/assets/images/hamid.jpeg";
-import ristek from "@/assets/images/arya.png";
-import humas from "@/assets/images/galbin.jpeg";
-import edu from "@/assets/images/apung.jpeg";
+import ketum from "@/assets/images/raka.png";
+import waketum from "@/assets/images/adel.png";
+import admin from "@/assets/images/rafiq.png";
+import finance from "@/assets/images/khalisa.png";
+import creative from "@/assets/images/abda.png";
+import ristek from "@/assets/images/ilham.png";
+import humas from "@/assets/images/ayu.png";
+import edu from "@/assets/images/mita.png";
 
 const team = [
-  { name: "Miftahul Fitriah", role: "President", image: ketum },
-  { name: "Raka Adrian", role: "Vice President", image: waketum },
-  { name: "Syaqilla Maulida", role: "Administration", image: sekre },
-  { name: "Rofiqo Aldina", role: "Finansial", image: bandar },
-  { name: "Abdul Hamid", role: "Creative & Design", image: creative },
-  { name: "Naufal Arya", role: "Riset & Teknologi", image: ristek },
-  { name: "Galbin Adi", role: "Humas & Media", image: humas },
-  { name: "Alfin Masykur", role: "Human Capital", image: edu },
+  { name: "Raka Adrian Hartono", role: "President", image: ketum },
+  { name: "Salsabila Adelia Putrie", role: "Vice President", image: waketum },
+  { name: "Muhammad Rafiq Mizan", role: "Administration", image: admin },
+  { name: "Khalisa Azzahra", role: "Finansial", image: finance },
+  { name: "Ilham Saputra", role: "Riset & Teknologi", image: ristek },
+  { name: "Miftahul Jannah Y", role: "Human Capital", image: edu },
+  { name: "Abda Dhohir Ramadhan", role: "Creative & Design", image: creative },
+  { name: "Ayu Agustyna Hoky", role: "Humas & Media", image: humas },
 ];
 
 const aspirasiTypes = [

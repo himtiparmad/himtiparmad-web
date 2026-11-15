@@ -27,7 +27,7 @@ const organizationData = [
       sections: [
         {
           title: "Nama Kabinet",
-          content: `HIMTI Innovara- Nama kabinet untuk HIMTI periode 2024/2025 yang terdiri dari dua kata, yaitu ‘Neo’ yang berarti baru dan ‘Cosmic’ merujuk pada kosmos atau alam semesta. Secara terminologi, Innovaraberarti alam yang baru. Filosofi kami adalah mengukir jejak di lanskap inovasi, menciptakan dimensi baru, dengan arah gerak baru, yang berfokus pada riset dan pengembangan.`,
+          content: `HIMTI Nexa - Nama kabinet untuk HIMTI periode 2026/2027 yang merupakan singkatan dari 'Next Era', merepresentasikan generasi baru dan energi baru yang siap membawa HIMTI melangkah lebih jauh. Kami hadir untuk berinovasi, berkolaborasi, dan menjadi wadah bagi generasi masa depan IT yang luar biasa.`,
         },
         {
           title: "Visi Organisasi",
