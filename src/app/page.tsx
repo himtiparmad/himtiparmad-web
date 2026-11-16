@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Hero from "@/assets/images/hero_himti.webp";
+import Hero from "@/assets/images/hero.webp";
 import Link from "next/link";
 import { ArrowUpRight, Plus } from "lucide-react";
 import EventImage from "@/components/event";
@@ -65,6 +65,7 @@ export default function Home() {
               src={Hero}
               alt="Hero HIMTI Paramadina"
               fill
+              quality={95}
               sizes="(max-width: 1440px) 100vw, 1200px"
               className="object-cover"
               priority
@@ -114,7 +115,7 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-2">
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             <EventImage
               src="/images/ip_routing.jpg"
               href="/proker"
@@ -126,6 +127,12 @@ export default function Home() {
               href="/proker"
               alt="IT FEST 6.0 (Terlaksana)"
               title="IT FEST 6.0 (Terlaksana)"
+            />
+            <EventImage
+              src="/images/reformatics_26.jpg"
+              href="/proker"
+              alt="Reformatics 2026 (Terlaksana)"
+              title="Reformatics 2026 (Terlaksana)"
             />
           </div>
         </div>

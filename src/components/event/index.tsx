@@ -21,7 +21,8 @@ const EventImage: React.FC<EventImageProps> = ({ src, alt, title, href }) => {
           src={src}
           alt={alt}
           fill
-          sizes="(max-width: 1024px) 100vw, 50vw"
+          quality={95}
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 480px"
           className="object-cover transition-transform duration-500 ease-apple group-hover:scale-[1.03]"
         />
       </div>

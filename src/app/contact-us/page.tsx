@@ -135,8 +135,9 @@ export default function KontakKami() {
                         src={member.image}
                         alt={member.name}
                         fill
+                        quality={95}
                         loading={i < team.length ? "eager" : "lazy"}
-                        sizes="(max-width: 640px) 46vw, (max-width: 1024px) 30vw, 340px"
+                        sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 360px"
                         className="object-cover grayscale transition-transform duration-500 ease-apple group-hover:scale-[1.04]"
                       />
                       <div className="pointer-events-none absolute inset-0 bg-brand-secondary/25 mix-blend-multiply" />

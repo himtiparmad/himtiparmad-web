@@ -1,4 +1,6 @@
-export const RistekIcon = ({ className }) => (
+import React from "react";
+
+export const RistekIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     width="40"
@@ -25,7 +27,7 @@ export const RistekIcon = ({ className }) => (
   </svg>
 );
 
-export const SekretarisIcon = ({ className }) => (
+export const SekretarisIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     width="40"
@@ -47,7 +49,7 @@ export const SekretarisIcon = ({ className }) => (
   </svg>
 );
 
-export const BendaharaIcon = ({ className }) => (
+export const BendaharaIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     width="40"
@@ -71,7 +73,7 @@ export const BendaharaIcon = ({ className }) => (
   </svg>
 );
 
-export const KreatifIcon = ({ className }) => (
+export const KreatifIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     width="40"
@@ -88,7 +90,7 @@ export const KreatifIcon = ({ className }) => (
   </svg>
 );
 
-export const HumasIcon = ({ className }) => (
+export const HumasIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     width="40"
@@ -111,7 +113,7 @@ export const HumasIcon = ({ className }) => (
   </svg>
 );
 
-export const EduIcon = ({ className }) => (
+export const EduIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     width="40"

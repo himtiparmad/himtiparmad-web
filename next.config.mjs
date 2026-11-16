@@ -11,14 +11,8 @@ const nextConfig = {
     pagesBufferLength: 2,
   },
   images: {
-    formats: ["image/avif", "image/webp"],
-    minimumCacheTTL: isDev ? 0 : 2592000,
-    localPatterns: [
-      { pathname: "/images/**" },
-      { pathname: "/images/**", search: "?v=4" },
-    ],
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
-    imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+    unoptimized: true,
+    qualities: [75, 90, 95],
   },
   experimental: {
     optimizePackageImports: [

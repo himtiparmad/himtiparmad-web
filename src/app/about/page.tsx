@@ -122,7 +122,8 @@ export default function About() {
                         src={src}
                         alt={`Dokumentasi HIMTI ${rowIndex + 1}-${i}`}
                         fill
-                        sizes="256px"
+                        quality={95}
+                        sizes="(max-width: 640px) 320px, 400px"
                         className="object-cover"
                       />
                     </div>
@@ -143,7 +144,8 @@ export default function About() {
                 src="/images/ketum_himti.png"
                 alt="Raka Adrian Hartono — Ketua Umum HIMTI"
                 fill
-                sizes="(max-width: 768px) 100vw, 320px"
+                quality={95}
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 45vw, 480px"
                 className="object-cover"
                 priority
               />
@@ -166,7 +168,8 @@ export default function About() {
                 src="/images/waketum_himti.png"
                 alt="Salsabila Adelia Putrie — Wakil Ketua Umum HIMTI"
                 fill
-                sizes="(max-width: 768px) 100vw, 320px"
+                quality={95}
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 45vw, 480px"
                 className="object-cover"
                 priority
               />

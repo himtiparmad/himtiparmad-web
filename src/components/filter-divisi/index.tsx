@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef } from "react";
+import React, { useState, useRef } from "react";
 import { motion } from "framer-motion";
 import {
   SekretarisIcon,
@@ -11,7 +11,13 @@ import {
   EduIcon,
 } from "../icons";
 
-const divisions = [
+interface DivisionNav {
+  name: string;
+  id: string;
+  icon: React.ComponentType<{ className?: string }>;
+}
+
+const divisions: DivisionNav[] = [
   { name: "Administration", id: "department-administration", icon: SekretarisIcon },
   { name: "Financial", id: "department-financial", icon: BendaharaIcon },
   { name: "Public Relations & Media", id: "department-public-relations-and-media", icon: HumasIcon },
@@ -21,9 +27,9 @@ const divisions = [
 ];
 
 export default function FilterDivisi() {
-  const [active, setActive] = useState("");
-  const [hovered, setHovered] = useState(null);
-  const textRefs = useRef({});
+  const [active, setActive] = useState<string>("");
+  const [hovered, setHovered] = useState<string | null>(null);
+  const textRefs = useRef<Record<string, HTMLElement | null>>({});
 
   return (
     <aside className="fixed left-0 top-[124px] z-40 hidden flex-col gap-2 tablet:flex" aria-label="Navigasi divisi">
@@ -68,7 +74,9 @@ export default function FilterDivisi() {
                 }`}
               />
               <span
-                ref={(el) => (textRefs.current[item.id] = el)}
+                ref={(el) => {
+                  textRefs.current[item.id] = el;
+                }}
                 className={`whitespace-nowrap text-caption transition-opacity duration-200 ${
                   hovered === item.id ? "opacity-100" : "opacity-0"
                 }`}

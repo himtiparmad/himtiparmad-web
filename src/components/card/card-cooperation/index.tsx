@@ -13,6 +13,7 @@ export const CardCooperation = ({ image, alt }: CardCooperationProps) => {
         width={140}
         height={60}
         alt={alt}
+        quality={95}
         className="h-auto max-h-16 w-auto object-contain"
       />
     </div>

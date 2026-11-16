@@ -54,7 +54,8 @@ export default function HimtiCommitteeCards({ members }: Props) {
                   src={m.image}
                   alt={m.name}
                   fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  quality={95}
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 360px"
                   className={`object-cover transition-transform duration-500 ease-apple ${
                     hoverId === m.id ? "scale-[1.03]" : "scale-100"
                   }`}
