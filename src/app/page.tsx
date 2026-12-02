@@ -1,314 +1,218 @@
 import Image from "next/image";
-import Hero from "@/assets/images/hero_himti.png";
-import Button from "@/components/button";
-import { Icon } from "@iconify/react/dist/iconify.js";
-import EventImage from "@/components/event";
-import ArticleCard from "@/components/article";
-import BlogIcon from "@/assets/icons/blog.svg";
+import Hero from "@/assets/images/hero.webp";
 import Link from "next/link";
+import { ArrowUpRight, Plus } from "lucide-react";
+import EventImage from "@/components/event";
 import Programs from "@/components/programs";
 import { featuredData } from "./_data/featured_data";
 import { CardCooperation } from "@/components/card/card-cooperation";
 import HimtiCommitteeCards, { members } from "@/components/himti-commitee";
-import { ArrowUpRight, Mail, Pin } from "lucide-react";
-import { GiSafetyPin } from "react-icons/gi";
+
+const faqs = [
+  {
+    q: "Apa kepanjangan dari HIMTI Paramadina?",
+    a: "HIMTI Paramadina merupakan akronim dari Himpunan Mahasiswa Teknik Informatika Universitas Paramadina.",
+  },
+  {
+    q: "Apa nama kabinet HIMTI Paramadina?",
+    a: "Setiap kepengurusan memiliki nama kabinet berbeda. Periode 2026/2027 bernama kabinet ‘Nexa’ (Next Era), hadir dengan generasi baru dan energi baru untuk berinovasi, berkolaborasi, dan membawa HIMTI melangkah lebih jauh.",
+  },
+  {
+    q: "Apakah HIMTI Nexa memiliki slogan/tagline?",
+    a: "HIMTI Nexa hadir dengan semangat generasi baru dan energi baru yang siap membawa HIMTI melangkah lebih jauh sebagai wadah bagi generasi masa depan IT yang luar biasa.",
+  },
+  {
+    q: "Bagaimana struktur organisasi HIMTI Nexa?",
+    a: "Struktur terdiri dari Ketua Umum, Wakil Ketua, serta 6 Departemen: Administrasi & Keuangan, Riset & Teknologi, Pendidikan & Pelatihan, Kreatif & Desain, Media & Publikasi, serta Humas & Diplomasi.",
+  },
+  {
+    q: "Siapa saja yang boleh menjadi pengurus HIMTI Nexa?",
+    a: "Semua mahasiswa aktif Program Studi Teknik Informatika Universitas Paramadina berhak mendaftarkan diri saat open recruitment pengurus.",
+  },
+  {
+    q: "Apakah bisa menjalin kerja sama dengan HIMTI? Bagaimana caranya?",
+    a: "HIMTI sangat terbuka untuk kolaborasi. Kamu dapat menghubungi kami melalui Instagram @himtiparamadina atau email himti@paramadina.ac.id.",
+  },
+];
 
 export default function Home() {
   return (
     <div className="w-full">
-      <div className="relative w-full h-[120vh] sm:h-[120vh] md:h-[80vh] lg:h-[120vh] overflow-hidden rounded-[20px]">
-        {/* Background Hero */}
-        <Image
-          src={Hero}
-          alt="hero"
-          fill
-          className="object-cover rounded-[20px]"
-          priority
-        />
-
-        {/* Overlay hitam transparan */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black/80 rounded-[20px]" />
-
-        {/* Teks Hero */}
-        <div className="absolute inset-0 flex flex-col items-center justify-center text-white text-center px-4 sm:px-8 md:px-16">
-          <div className="mb-4 flex w-fit items-center rounded-full border border-gray-200 bg-white/50 p-1 backdrop-blur">
-            <div className="rounded-full bg-gray-200/50 px-2 py-1 font-semibold text-gray-700 backdrop-blur md:block text-xs md:text-md">
-              # The{" "}
-              <span className="text-brand-main font-main">Next Level</span>{" "}
-              Squad
-            </div>
-          </div>
-          <h1
-            className="font-main leading-tight mb-4
-      text-4xl sm:text-5xl md:text-7xl lg:text-[96px]"
-          >
-            HIMTI
-            <span className="text-brand-main font-bold"> INNOVARA</span>
+      {/* Hero */}
+      <section className="tile-light section">
+        <div className="container-page text-center">
+          <p className="eyebrow"># The Next Level Squad</p>
+          <h1 className="heading-hero mx-auto mt-4 max-w-[980px]">
+            HIMTI <span className="text-brand-link">NEXA</span>
           </h1>
-
-          <p className="text-xs sm:text-base md:text-lg text-gray-200 max-w-xl">
-            Selamat datang di perjalanan inovasi, kolaborasi, dan unggulan di
-            bidang Informatika.
+          <p className="lead-copy mx-auto mt-5 max-w-2xl text-ink-muted">
+            Selamat datang di perjalanan inovasi, kolaborasi, dan keunggulan
+            teknologi di bidang Informatika Universitas Paramadina.
           </p>
+
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <Link href="#tentang" className="btn-primary">
+              Jelajahi Profil
+              <ArrowUpRight className="h-4 w-4" />
+            </Link>
+            <Link href="/proker" className="btn-secondary">
+              Program Kerja
+            </Link>
+          </div>
+
+          <div className="relative mx-auto mt-12 aspect-[16/9] w-full max-w-[1200px] overflow-hidden bg-surface-parchment">
+            <Image
+              src={Hero}
+              alt="Hero HIMTI Paramadina"
+              fill
+              quality={95}
+              sizes="(max-width: 1440px) 100vw, 1200px"
+              className="object-cover"
+              priority
+            />
+          </div>
         </div>
-      </div>
-
-      <section className="py-12 text-center px-4 z-20" id="lihatselengkapnya">
-        <div className="flex items-center justify-center gap-2">
-          <h2 className="text-2xl font-main lg:text-4xl font-bold text-[#0066FF] mt-12 mb-4">
-            Selamat Datang di Himti Paramadina
-          </h2>
-
-          {/* ICON LINK KE /about */}
-          <Link href="/about">
-            <GiSafetyPin className="w-4 h-4 text-[#0066FF] hover:text-white hover:text-blue-700 transition" />
-          </Link>
-        </div>
-
-        <p className="max-w-5xl mx-auto text-dark-dark">
-          HIMTI Paramadina (Himpunan Mahasiswa Teknik Informatika Universitas
-          Paramadina) merupakan organisasi resmi mahasiswa yang menaungi
-          mahasiswa Program Studi Teknik Informatika di Universitas Paramadina.
-          Organisasi ini berperan sebagai wadah bagi mahasiswa untuk
-          mengembangkan kemampuan akademik, organisasi, dan keterampilan
-          interpersonal melalui berbagai program dan kegiatan baik di dalam
-          maupun di luar kampus.
-        </p>
-
-        <div className="my-5 mx-auto bg-[#0066FF] w-40 h-2 rounded-full"></div>
       </section>
 
-      <div className="mt-28 px-11 text-white">
-        <div className="flex flex-col lg:flex-row justify-between">
-          <div>
-            <h2 className="md:text-[40px] text-4xl leading-[130%] font-main text-brand-main">
-              Program yang Akan Datang
-            </h2>
-            <p className="text-base mt-2 font-normal text-dark-dark">
-              Berikut adalah beberapa program yang akan diselenggarakan oleh
-              HIMTI Paramadina dalam waktu dekat.
+      {/* About */}
+      <section id="tentang" className="tile-parchment section scroll-mt-24">
+        <div className="container-narrow text-center">
+          <p className="eyebrow">Tentang Organisasi</p>
+          <h2 className="heading-lg mt-3">
+            Selamat Datang di <span className="text-brand-link">HIMTI Paramadina</span>
+          </h2>
+          <p className="body-copy mx-auto mt-5 max-w-2xl">
+            HIMTI Paramadina (Himpunan Mahasiswa Teknik Informatika Universitas
+            Paramadina) merupakan organisasi resmi mahasiswa yang menaungi
+            mahasiswa Program Studi Teknik Informatika. Organisasi ini berperan
+            sebagai wadah untuk mengembangkan kemampuan akademik, organisasi, dan
+            keterampilan interpersonal melalui berbagai program dan kegiatan baik
+            di dalam maupun di luar kampus.
+          </p>
+          <div className="mt-6">
+            <Link href="/about" className="btn-link">
+              Selengkapnya tentang kami
+              <ArrowUpRight className="h-4 w-4" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Upcoming events */}
+      <section className="tile-dark section">
+        <div className="container-page">
+          <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+            <div className="max-w-2xl">
+              <p className="eyebrow-dark">Agenda Terdekat &amp; Terlaksana</p>
+              <h2 className="heading-lg mt-3">Program Kerja Unggulan</h2>
+              <p className="body-copy-dark mt-4">
+                Program kerja unggulan HIMTI Paramadina Kabinet Nexa 2026/2027.
+              </p>
+            </div>
+            <Link href="/proker" className="btn-link-dark shrink-0">
+              Semua Program
+              <ArrowUpRight className="h-4 w-4" />
+            </Link>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <EventImage
+              src="/images/ip_routing.jpg"
+              href="/proker"
+              alt="IP Routing (Malam Keakraban)"
+              title="IP Routing (Malam Keakraban)"
+            />
+            <EventImage
+              src="/images/itfest_6.jpg"
+              href="/proker"
+              alt="IT FEST 6.0 (Terlaksana)"
+              title="IT FEST 6.0 (Terlaksana)"
+            />
+            <EventImage
+              src="/images/reformatics_26.jpg"
+              href="/proker"
+              alt="Reformatics 2026 (Terlaksana)"
+              title="Reformatics 2026 (Terlaksana)"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Programs */}
+      <section className="tile-light section">
+        <div className="container-narrow">
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="eyebrow">Aktivitas Tahunan</p>
+            <h2 className="heading-lg mt-3">Agenda Program Kerja HIMTI</h2>
+            <p className="body-copy mt-4">
+              HIMTI memiliki beberapa agenda program kerja setiap tahunnya yang
+              melibatkan mahasiswa, dosen, alumni, serta mitra eksternal.
             </p>
           </div>
-          <div className="flex items-center py-4 md:py-0">
-            <a
-              href="/proker"
-              className="text-brand-main text-base font-normal flex items-center"
-            >
-              Full list di sini cuy
-              <Icon
-                icon={"material-symbols:arrow-right-alt"}
-                className="w-6 h-6 ml-2 transform rotate-[-45deg]"
-              />
-            </a>
-          </div>
-        </div>
-        <div className="w-full flex flex-col lg:flex-row gap-6 mt-14">
-          <EventImage
-            src={"/images/itfest_4.jpg"}
-            href="/proker"
-            alt="HIMTI IT Fest Competition 5.0"
-            title="HIMTI IT Fest Competition 5.0"
-          />
-          <EventImage
-            src={"/images/reformatics_24.jpg"}
-            href="/proker"
-            alt="Reformatics 2025"
-            title="Reformatics 2025"
-          />
-        </div>
-      </div>
 
-      {/* <div className="px-11">
-        <h3 className="text-brand-main font-main text-4xl justify-center text-center pt-[120px]">
-          Read Our Article
-        </h3>
-        <p className="text-dark-dark justify-center text-center pt-6">
-          These articles are managed by the Research and Technology Department
-          of HIMTI Paramadina. <br />
-          Contains the latest information and technology, including hot
-          technology issues
-        </p>
-        <div className="grid grid-cols-1 mt-16 divide-y-2 divide-dark-main border-y-2 border-dark-main">
-          {[1, 2, 3, 4, 5, 6]
-            .reduce<number[][]>((result, _, index, array) => {
-              // Memecah array menjadi sub-array berisi 2 elemen
-              if (index % 2 === 0) {
-                result.push(array.slice(index, index + 2));
-              }
-              return result;
-            }, [])
-            .map((pair, index) => (
-              <div key={index} className="flex lg:flex-row flex-col justify-between py-6">
-                {pair.map((num) => {
-                  if (num === 6) {
-                    return (
-                      <div
-                        key={num}
-                        className="w-1/2 flex flex-col items-center justify-center"
-                      >
-                        <Link
-                          href="/articles"
-                          className="text-brand-main text-xl font-normal flex items-center"
-                        >
-                          see all articles
-                        </Link>
-                        <p className="text-base text-[#797979] italic">
-                          read more articles
-                        </p>
-                      </div>
-                    );
-                  }
-                  return (
-                    <div key={num} className="w-1/2">
-                      <ArticleCard
-                        src={BlogIcon}
-                        alt="blog"
-                        title="Lorem Ipsum"
-                        author="Author Placeholder | Month XX, 20XX"
-                        href="/articles"
-                      />
-                    </div>
-                  );
-                })}
-              </div>
-            ))}
-        </div>
-      </div> */}
-
-      <div className="px-11 mt-32">
-        <div className="md:w-3/4 w:1/2 m-auto text-center flex flex-col items-start md:items-center">
-          <h3 className="text-brand-main font-main text-3xl md:text-4xl">
-            Agenda Program Kerja HIMTI
-          </h3>
-          <p className="text-dark-dark pt-4 text-center">
-            HIMTI memiliki beberapa agenda program kerja (proker) setiap
-            tahunnya. Program-program ini melibatkan mahasiswa, dosen, alumni,
-            serta pihak-pihak terkait lainnya sebagai bentuk kolaborasi dan
-            pengembangan komunitas.
-          </p>
-        </div>
-        <div className="flex flex-col gap-6 mt-16">
-          {featuredData.map((item, index) => {
-            return (
+          <div className="mt-10 flex flex-col gap-3">
+            {featuredData.map((item) => (
               <Programs
-                key={index}
+                key={item.name}
                 title={item.name}
                 href={item.href}
-                backgroundColor="white"
+                status={item.status}
               />
-            );
-          })}
-          <Programs
-            title="Explore our programs"
-            href="/proker"
-            backgroundColor="green"
-          />
+            ))}
+            <Programs
+              title="Jelajahi Semua Program Kerja"
+              href="/proker"
+              backgroundColor="green"
+            />
+          </div>
         </div>
-      </div>
+      </section>
 
+      {/* Committee */}
       <HimtiCommitteeCards members={members} />
 
-      <div className="px-11 mt-20">
-        <h4 className="text-xl text-[#3A3A3C]">in cooperation with</h4>
-        <div className="flex lg:flex-row flex-col gap-5 mt-16">
-          <CardCooperation
-            image="/images/logo/paramadina.png"
-            alt="paramadina"
-          />
-          <CardCooperation image="/images/logo/fir.png" alt="fir" />
-          <CardCooperation image="/images/logo/ti.png" alt="ti" />
-          <CardCooperation image="/images/logo/sema.png" alt="sema" />
-        </div>
-      </div>
+      {/* Partnership */}
+      <section className="tile-light section">
+        <div className="container-page">
+          <p className="eyebrow">Partnership &amp; Network</p>
+          <h2 className="heading-lg mt-3">In Cooperation With</h2>
 
-      <div className="px-6 md:px-14 mt-24 mb-32">
-        <h3 className="text-brand-main text-3xl md:text-4xl text-center leading-snug">
-          <span className="text-brand-dark">Have Questions About HIMTI?</span>{" "}
-          <br />
-          <span className="font-main">We Have Answer!</span>
-        </h3>
-
-        {/* FAQ LIST */}
-        <div className="flex flex-col mt-10 space-y-10">
-          {/* ITEM */}
-          <div className="w-full flex flex-col md:flex-row md:items-start gap-5 pb-10 border-b border-[#3A3A3C]">
-            <h3 className="text-light-main text-lg md:text-xl md:w-1/3">
-              Apa kepanjangan dari HIMTI Paramadina?
-            </h3>
-            <p className="text-base text-dark-light md:w-2/3">
-              HIMTI Paramadina merupakan akronim atau kependekan dari Himpunan
-              Mahasiswa Teknik Informatika Universitas Paramadina.
-            </p>
-          </div>
-
-          <div className="w-full flex flex-col md:flex-row md:items-start gap-5 pb-10 border-b border-[#3A3A3C]">
-            <h3 className="text-light-main text-lg md:text-xl md:w-1/3">
-              Apa nama kabinet HIMTI Paramadina?
-            </h3>
-            <p className="text-base text-dark-light md:w-2/3">
-              Setiap kepengurusan memiliki nama kabinet yang berbeda-beda. HIMTI
-              Paramadina Kepengurusan 24/25 memiliki nama kabinet ‘Innovara’.
-              Innovara memiliki arti alam yang baru dengan filosofi menciptakan
-              dimensi baru yang berfokus pada riset dan pengembangan.
-            </p>
-          </div>
-
-          <div className="w-full flex flex-col md:flex-row md:items-start gap-5 pb-10 border-b border-[#3A3A3C]">
-            <h3 className="text-light-main text-lg md:text-xl md:w-1/3">
-              Apakah HIMTI Innovara memiliki slogan/tagline?
-            </h3>
-            <p className="text-base text-dark-light md:w-2/3">
-              HIMTI Innovara memiliki slogan “A Team Like No Other”, yang
-              bermakna HIMTI Innovara hadir sebagai tim baru dengan karakter dan
-              arah gerak berbeda yang lebih inovatif.
-            </p>
-          </div>
-
-          <div className="w-full flex flex-col md:flex-row md:items-start gap-5 pb-10 border-b border-[#3A3A3C]">
-            <h3 className="text-light-main text-lg md:text-xl md:w-1/3">
-              Bagaimana struktur organisasi HIMTI Innovara?
-            </h3>
-            <p className="text-base text-dark-light md:w-2/3">
-              Struktur HIMTI Innovara terdiri dari Ketua Umum, Wakil Ketua, dan
-              6 Departemen: Administrasi & Keuangan, Riset & Teknologi,
-              Pendidikan & Pelatihan, Kreatif & Desain, Media & Publikasi, dan
-              Humas & Diplomasi.
-            </p>
-          </div>
-
-          <div className="w-full flex flex-col md:flex-row md:items-start gap-5 pb-10 border-b border-[#3A3A3C]">
-            <h3 className="text-light-main text-lg md:text-xl md:w-1/3">
-              Siapa saja yang boleh menjadi pengurus HIMTI Innovara?
-            </h3>
-            <p className="text-base text-dark-light md:w-2/3">
-              Semua mahasiswa aktif Program Studi Teknik Informatika Universitas
-              Paramadina berhak mendaftarkan diri sebagai pengurus HIMTI.
-            </p>
-          </div>
-
-          <div className="w-full flex flex-col md:flex-row md:items-start gap-5 pb-10 border-b border-[#3A3A3C]">
-            <h3 className="text-light-main text-lg md:text-xl md:w-1/3">
-              Apakah bisa menjalin kerja sama dengan HIMTI? Bagaimana caranya?
-            </h3>
-            <p className="text-base text-dark-light md:w-2/3">
-              HIMTI sangat terbuka untuk berbagai bentuk kolaborasi. Kamu dapat
-              menghubungi HIMTI melalui Instagram @himtiparamadina atau email
-              himti@paramadina.ac.id untuk mengajukan kerja sama.
-            </p>
-          </div>
-
-          <div className="w-full flex flex-col md:flex-row md:items-start gap-5 pb-10 border-b border-[#3A3A3C]">
-            <h3 className="text-light-main text-lg md:text-xl md:w-1/3">
-              Bagaimana cara bertanya jika memiliki pertanyaan terkait HIMTI?
-            </h3>
-            <p className="text-base text-dark-light md:w-2/3">
-              Pertanyaan, ajakan, maupun tawaran dapat langsung dikirim melalui
-              Instagram @himtiparamadina atau email resmi
-              himti@paramadina.ac.id.
-            </p>
+          <div className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
+            <CardCooperation
+              image="/images/logo/paramadina.png"
+              alt="Universitas Paramadina"
+            />
+            <CardCooperation image="/images/logo/fir.png" alt="FIR" />
+            <CardCooperation image="/images/logo/ti.png" alt="Teknik Informatika" />
+            <CardCooperation image="/images/logo/sema.png" alt="SEMA Paramadina" />
           </div>
         </div>
-      </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="tile-parchment section">
+        <div className="container-narrow">
+          <div className="text-center">
+            <p className="eyebrow">Tanya Jawab</p>
+            <h2 className="heading-lg mt-3">
+              Have Questions About HIMTI? <br className="hidden sm:block" />
+              <span className="text-brand-link">We Have Answers!</span>
+            </h2>
+          </div>
+
+          <div className="mt-10 border-t border-hairline">
+            {faqs.map((faq) => (
+              <details key={faq.q} className="group border-b border-hairline">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 [&::-webkit-details-marker]:hidden">
+                  <span className="text-body-strong text-ink">{faq.q}</span>
+                  <Plus className="h-5 w-5 shrink-0 text-brand-link transition-transform duration-200 group-open:rotate-45" />
+                </summary>
+                <p className="body-copy max-w-2xl pb-5">{faq.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

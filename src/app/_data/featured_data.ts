@@ -1,31 +1,33 @@
-export const featuredData = [
+export interface FeaturedItem {
+  name: string;
+  status: "Direncanakan" | "Terlaksana";
+  href: string;
+}
+
+export const featuredData: FeaturedItem[] = [
   {
-    name: "HIMTI IT FEST COMPETITION 5.0",
-    href: "/programs/himti-it-fest-competition-5.0",
+    name: "Bukber HIMTI 2026",
+    status: "Terlaksana",
+    href: "/proker",
   },
   {
-    name: "Kobit",
-    href: "/programs/kobit",
+    name: "IT FEST 6.0",
+    status: "Terlaksana",
+    href: "/proker",
   },
   {
-    name: "Reformatics 2025",
-    href: "/programs/reformatics-2025",
+    name: "Kobit (Koding Bareng Informatika)",
+    status: "Terlaksana",
+    href: "/proker",
   },
   {
-    name: "Pengabdian Kepada Masyarakat",
-    href: "/programs/pengabdian-kepada-masyarakat",
+    name: "Reformatics 2026",
+    status: "Terlaksana",
+    href: "/proker",
+  },
+  {
+    name: "IP Routing (Malam Keakraban)",
+    status: "Direncanakan",
+    href: "/proker",
   },
 ];
-
-
-// "HIMTI IT Fest Competition 5.0",
-//   "Reformatics 2025",
-//   "Brahma: IT Fest Ready",
-//   "Brahma: Kobit & Barbar",
-//   "HIMTI GO!",
-//   "Microblog & Article",
-//   "Bengkel IT",
-//   "Pengabdian Kepada Masyarakat",
-//   "HIMTI Collaboration",
-//   "HIMTI Connect College",
-//   "HIMTI Connect Company",

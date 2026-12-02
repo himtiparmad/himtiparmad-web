@@ -2,15 +2,14 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { motion, AnimatePresence } from "framer-motion";
-import ketum from "@/assets/images/mita.png";
-import waketum from "@/assets/images/raka.png";
-import sekre from "@/assets/images/qilla.png";
-import bandar from "@/assets/images/rofiqo.png";
-import creative from "@/assets/images/hamid.jpeg";
-import ristek from "@/assets/images/arya.png";
-import humas from "@/assets/images/galbin.jpeg";
-import edu from "@/assets/images/apung.jpeg";
+import ketum from "@/assets/images/raka.png";
+import waketum from "@/assets/images/adel.png";
+import admin from "@/assets/images/rafiq.png";
+import finance from "@/assets/images/khalisa.png";
+import creative from "@/assets/images/abda.png";
+import ristek from "@/assets/images/ilham.png";
+import humas from "@/assets/images/ayu.png";
+import edu from "@/assets/images/mita.png";
 
 export type Member = {
   id: string;
@@ -21,62 +20,55 @@ export type Member = {
   major?: string;
   socials?: { twitter?: string; instagram?: string; linkedin?: string };
 };
+
 type Props = { members: Member[] };
+
 export default function HimtiCommitteeCards({ members }: Props) {
   const [hoverId, setHoverId] = useState<string | null>(null);
 
   return (
-    <section className="max-w-6xl mx-auto px-4 py-10 mt-32">
-      <div className="flex flex-col items-start md:items-center">
-        <h3 className="text-brand-main font-main text-3xl md:text-4xl text-xl">
-          Pengurus HIMTI
-        </h3>
-        <p className="text-dark-dark pt-4 text-center">
-          Pengurus inti HIMTI terdiri dari ketua, wakil ketua, serta koordinator
-          departemen yang memimpin berbagai bidang untuk memastikan keberjalanan
-          organisasi secara profesional dan kolaboratif.
-        </p>
-      </div>
-      <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 mt-16">
-        {members.map((m) => (
-          <div
-            key={m.id}
-            className="relative group rounded-2xl overflow-hidden cursor-pointer"
-            onMouseEnter={() => setHoverId(m.id)}
-            onMouseLeave={() => setHoverId(null)}
-          >
-            <Image
-              src={m.image}
-              alt={m.name}
-              className="w-full h-fill object-cover rounded-2xl mt-12 md:mt-0 transition duration-300 group-hover:brightness-50"
-            />
+    <section className="section tile-parchment">
+      <div className="container-page">
+        <div className="max-w-[980px]">
+          <p className="eyebrow">Kabinet Nexa</p>
+          <h2 className="heading-lg mt-3">
+            Pengurus <span className="text-brand-link">HIMTI</span>
+          </h2>
+          <p className="body-copy mt-4 max-w-2xl">
+            Pengurus inti HIMTI terdiri dari ketua, wakil ketua, serta koordinator
+            departemen yang memimpin berbagai bidang untuk memastikan keberjalanan
+            organisasi secara profesional dan kolaboratif.
+          </p>
+        </div>
 
-            {/* Tooltip hanya untuk DESKTOP */}
-            <AnimatePresence>
-              {hoverId === m.id && (
-                <motion.div
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  exit={{ opacity: 0 }}
-                  className="absolute inset-0 hidden md:flex flex-col items-center justify-center text-center px-4"
-                >
-                  <div className="bg-white/90 text-black px-4 py-2 rounded-xl shadow-lg">
-                    <p className="font-bold">{m.name}</p>
-                    <p className="text-sm">{m.major}</p>
-                    <p className="text-xs text-gray-200">{m.role}</p>
-                  </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
-
-            {/* DESKRIPSI KHUSUS MOBILE (tanpa tooltip) */}
-            <div className="md:hidden mt-6 text-center">
-              <p className="font-bold text-white text-4xl">{m.name}</p>
-              <p className="text-sm text-white">{m.major}</p>
-              <p className="text-xs text-white">{m.role}</p>
-            </div>
-          </div>
-        ))}
+        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+          {members.map((m) => (
+            <article
+              key={m.id}
+              className="card card-hover overflow-hidden"
+              onMouseEnter={() => setHoverId(m.id)}
+              onMouseLeave={() => setHoverId(null)}
+            >
+              <div className="relative aspect-[3/4] w-full overflow-hidden bg-surface-parchment">
+                <Image
+                  src={m.image}
+                  alt={m.name}
+                  fill
+                  quality={95}
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 360px"
+                  className={`object-cover transition-transform duration-500 ease-apple ${
+                    hoverId === m.id ? "scale-[1.03]" : "scale-100"
+                  }`}
+                />
+              </div>
+              <div className="p-4">
+                <p className="truncate text-body-strong text-ink">{m.name}</p>
+                <p className="mt-0.5 truncate text-caption text-brand-link">{m.role}</p>
+                <p className="mt-0.5 truncate text-fine text-ink-fine">{m.major}</p>
+              </div>
+            </article>
+          ))}
+        </div>
       </div>
     </section>
   );
@@ -85,58 +77,58 @@ export default function HimtiCommitteeCards({ members }: Props) {
 export const members: Member[] = [
   {
     id: "1",
-    name: "Miftahul Fitriah",
+    name: "Raka Adrian Hartono",
     role: "President",
     major: "Teknik Informatika",
     image: ketum,
   },
   {
     id: "2",
-    name: "Raka Adrian Hartono",
+    name: "Salsabila Adelia Putrie",
     role: "Vice President",
     major: "Teknik Informatika",
     image: waketum,
   },
   {
     id: "3",
-    name: "Syaqilla Maulida",
+    name: "Muhammad Rafiq Mizan",
     role: "Department Administration",
     major: "Teknik Informatika",
-    image: sekre,
-  },
-  {
-    id: "7",
-    name: "Rofiqo Aldina",
-    role: "Department Finansial",
-    major: "Teknik Informatika",
-    image: bandar,
+    image: admin,
   },
   {
     id: "4",
-    name: "Abdul Hamid",
-    role: "Creative & Design",
+    name: "Khalisa Azzahra",
+    role: "Department Financial",
     major: "Teknik Informatika",
-    image: creative,
+    image: finance,
   },
   {
     id: "5",
-    name: "Naufal Arya",
-    role: "Riset & Teknologi",
+    name: "Ilham Saputra",
+    role: "Department Research & Technology",
     major: "Teknik Informatika",
     image: ristek,
   },
   {
     id: "6",
-    name: "Galbin Adi",
-    role: "Humas & Media",
+    name: "Miftahul Jannah Y",
+    role: "Department Human Capital & Education",
     major: "Teknik Informatika",
-    image: humas,
+    image: edu,
+  },
+  {
+    id: "7",
+    name: "Abda Dhohir Ramadhan",
+    role: "Department Creative & Design",
+    major: "Teknik Informatika",
+    image: creative,
   },
   {
     id: "8",
-    name: "Alfin Masykur",
-    role: "Human Capital & Education",
+    name: "Ayu Agustyna Hoky",
+    role: "Department Public Relations & Media",
     major: "Teknik Informatika",
-    image: edu,
+    image: humas,
   },
 ];

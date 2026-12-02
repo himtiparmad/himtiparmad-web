@@ -7,14 +7,14 @@ type CardCooperationProps = {
 
 export const CardCooperation = ({ image, alt }: CardCooperationProps) => {
   return (
-    <div className="bg-white bg-opacity-5 w-full h-52 rounded-md flex flex-row items-center justify-center">
+    <div className="card card-hover flex h-40 w-full items-center justify-center p-6">
       <Image
         src={image}
-        width={0}
-        height={0}
-        sizes="100%"
+        width={140}
+        height={60}
         alt={alt}
-        className="w-48"
+        quality={95}
+        className="h-auto max-h-16 w-auto object-contain"
       />
     </div>
   );
